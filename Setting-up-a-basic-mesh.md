@@ -51,12 +51,12 @@ First, look at the [[Prism Layers]] settings (under [[Default Controls]]) and ch
 
 
 Now, it is obviously important to be able to properly see your mesh. For that, we need to make a new Derived Part. Right click Derived Parts, Section, Plane Section, and make the plane normal to a direction that enables you to cover one of the rocket's fins (in this model's case, it is using a (0,1,0) normal vector). Make sure it is set to "Mesh Displayer", and click "Create".
-![[Pasted image 20231118161828.png]]
+![](https://github.com/juandurante2005/cfd-wiki/blob/main/Pasted%20image%2020231118161828.png)
 
 
 Close out of that, right click "Scenes", and make a new Mesh Scene. You'll probably see a dark yellow ball, which isn't very helpful. To fix what parts are being displayed, open the scene drop-down and the Mesh 1 drop-down. Click Parts, then on the three dots that appear on the bottom right Properties menu. Unselect all of the parts in Regions, and click the Derived Parts folder to select our new derived plane. Click OK and close the window. 
 
 You're probably itching to see your new, surely beautiful mesh, so right click on your Automated Mesh operation and hit "Execute" (you can also change your Execution Mode to Parallel for increased speed). Once it's finished, drag your camera to put the plane in view (for y-normal planes, hitting the 's' key also rotates the view adequately) and you should be presented with something like this:
-![[Pasted image 20231118162440.png]]
+![](https://github.com/juandurante2005/cfd-wiki/blob/main/Pasted%20image%2020231118162440.png)
 
 Not great, right? Never fear! Turn to the next section, [[Mesh refinement]], for some tips regarding getting your mesh into shape.
