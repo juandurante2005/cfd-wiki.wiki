@@ -3,7 +3,7 @@ This section covers setting up a basic model, scenes, and automated mesh.
 #### Importing and preparing CAD
 [[Make a new file]], then select the "import CAD model into 3D-CAD" to bring in your chosen model, which should be a fully filled in (no hollow inside to avoid internal meshing) SolidWorks model, saved as a [[parasolid]] or similar, with as fine a tessellation on the rounded edges as possible (check [[Ideal CAD Models]] for more information)
 
-![[Pasted image 20231113195631.png]]
+![](https://github.com/juandurante2005/cfd-wiki/blob/main/Pasted%20image%2020231113195631.png)
 
 Once the model is imported, you should see a new [[scene]] open up, displaying your model as it was imported by STAR-CCM+ into the file. Inspect it to make sure everything transferred correctly, and to make sure the axes are lined up as you would like. For this wiki, the flow direction will be assumed to be in the positive x-direction, so to follow along exactly it will help to rotate the model as needed. 
 
