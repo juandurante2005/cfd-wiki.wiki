@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "474ad2da4186091c",
+        "id": "eaeeb20a0db29fd9",
         "type": "tabs",
         "children": [
           {
-            "id": "b07af8872625e1f9",
+            "id": "1702143cc696076a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -18,8 +18,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "17b87baa4f289bb1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mesh refinement.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Setting-up-a-basic-mesh.md",
+                "file": "Mesh refinement.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Setting-up-a-basic-mesh.md",
+                "file": "Mesh refinement.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Setting-up-a-basic-mesh.md"
+                "file": "Mesh refinement.md"
               }
             }
           }
@@ -146,8 +159,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "42c09adf0cedb0eb",
+  "active": "17b87baa4f289bb1",
   "lastOpenFiles": [
+    "Base Size.md",
+    "Setting-up-a-basic-mesh.md",
+    "Default Controls.md",
+    "Introduction and Main Page.md",
+    "Mesh refinement.md",
+    "Surface Controls.md",
     "Pictures/Pasted image 20231118162440.png",
     "Pictures/Pasted image 20231118161828.png"
   ]

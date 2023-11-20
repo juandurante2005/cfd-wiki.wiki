@@ -1,0 +1,1 @@
+The base for most controls in STAR-CCM+. For any setting defined relative to the Base Size, scaling this setting up or down will scale all of those settings accordingly too.
