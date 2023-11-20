@@ -9,3 +9,4 @@ NOTE: This tutorial will be entirely done using STAR-CCM+ version 2302.0001 (18.
 2. [[Mesh refinement]]
 3. [[Running your simulation]]
 4. [[Basic STAR-CCM+ controls/commands]]
+5. [[HPRC Simulation]]
